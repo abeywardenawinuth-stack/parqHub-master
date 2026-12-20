@@ -428,3 +428,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ⭐ **Star this repository if you find it helpful!**
 
 *Built with ❤️ for smarter urban mobility*
+## Public demo
+
+The `demo` profile runs without MySQL. It fills an in-memory database with invented data, which resets whenever the server restarts. `Dockerfile` starts the app this way on Vercel.
+
+```
+mvn package
+java -Dspring.profiles.active=demo -jar target/parqHub-0.0.1-SNAPSHOT.jar
+```
+
+On your own computer, also set `DEMO_SECURE_COOKIE=false`. Nobody can sign in to the admin side of the demo unless you set `DEMO_ADMIN_PASSWORD`.
